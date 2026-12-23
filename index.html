@@ -2,120 +2,615 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Nguyen Trung Nguyen's professional portfolio in AI response evaluation, Vietnamese language quality, data annotation and artificial intelligence.">
-  <meta name="theme-color" content="#101f2e">
-  <title>Nguyen Trung Nguyen | AI &amp; Language Quality Portfolio</title>
-  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMDIzMzMiLz48cGF0aCBkPSJNMTUgNDZWMThoNmwxOCAxOVYxOGg3djI4aC02TDIyIDI3djE5eiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUxIiBjeT0iNDkiIHI9IjUiIGZpbGw9IiNhNWVkY2QiLz48L3N2Zz4K" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nguyen Trung Nguyen's personal portfolio in Vietnamese AI training, data annotation, and language quality.">
+  <title>Nguyen Trung Nguyen</title>
+
   <style>
-:root{--ink:#10212f;--navy:#102333;--navy-deep:#0b1a27;--teal:#0c785e;--mint:#a5edcd;--paper:#fff;--pale:#f4f7f7;--muted:#556674;--line:#dce4e6;--radius:16px;--shadow:0 16px 40px #10212f0c;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.65;scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0;background:#fff}a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #22b78b;outline-offset:4px}.skip{position:absolute;left:12px;top:-90px;background:#fff;color:var(--ink);padding:12px;z-index:100}.skip:focus{top:12px}.wrap{max-width:1160px;margin:auto;padding-inline:32px}.site-header{background:#fff;border-bottom:1px solid var(--line)}.nav{height:75px;display:flex;align-items:center;justify-content:space-between;gap:30px}.brand{display:flex;gap:12px;align-items:center;font-weight:750;font-size:15px;letter-spacing:-.02em}.brandmark{display:grid;place-items:center;position:relative;border-radius:9px;width:38px;height:38px;background:var(--navy);color:white;font-size:24px;letter-spacing:-.06em;line-height:1}.brandmark span{position:absolute;bottom:4px;right:6px;color:var(--mint);font-size:17px}nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;color:#42535e}nav a:hover{color:var(--teal)}.nav-contact{color:var(--ink);padding:8px 18px;border:1px solid #cbd8dc;border-radius:7px}.hero{background:radial-gradient(ellipse at 83% 6%,#254b4c 0%,transparent 50%),linear-gradient(125deg,#102333,#0b1b29);color:white;padding:76px 0 72px}.hero-grid{display:grid;grid-template-columns:1.13fr .87fr;gap:56px;align-items:center}.location{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:#b9cdd5;letter-spacing:.015em}.location-line{width:8px;height:8px;border-radius:50%;background:#a5edcd;display:inline-block;flex-shrink:0}.hero-name{font-size:21px;font-weight:600;margin:32px 0 9px;color:#c7d8de;letter-spacing:-.025em}h1,h2,h3,h4,p{margin-top:0}h1{font-size:clamp(48px,5.5vw,75px);line-height:1.06;letter-spacing:-.065em;margin-bottom:24px;font-weight:730}h1 span{color:var(--mint)}.lead{max-width:560px;font-size:19px;line-height:1.65;color:#c2d2d9;margin-bottom:31px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;cursor:pointer;font-size:15px;font-weight:740;transition:background .18s,transform .18s;border:1px solid transparent;line-height:1.45}.button:hover{transform:translateY(-2px)}.primary{background:var(--mint);color:#102f2b}.primary:hover{background:#c0ffdf}.secondary{background:transparent;border-color:#6b848c;color:white}.secondary:hover{background:#ffffff12}.hero-foot{display:flex;align-items:center;gap:11px;flex-wrap:wrap;font-size:13px;color:#adc2cc;margin-top:32px}.hero-foot span{width:3px;height:3px;background:#80bda6;border-radius:50%}.hero-preview{border:1px solid #ffffff27;border-radius:var(--radius);overflow:hidden;background:#f9fcfc;color:var(--ink);box-shadow:0 24px 70px #030c1760;transform:rotate(0deg)}.preview-top{display:flex;align-items:center;gap:12px;padding:19px 23px;border-bottom:1px solid var(--line);background:#fff}.preview-icon{width:38px;height:38px;border-radius:9px;display:grid;place-items:center;background:#e4f5ef;color:var(--teal);font-weight:800;font-size:14px}.preview-top strong,.preview-top small{display:block;line-height:1.5}.preview-top strong{font-size:16px}.preview-top small{font-size:12px;color:var(--muted)}.preview-tag{margin-left:auto;font-size:12px;background:#eef3f3;padding:5px 8px;border-radius:6px;font-weight:700;white-space:nowrap}.preview-body{padding:19px 23px}.micro{font-size:11px;font-weight:800;letter-spacing:.09em;color:#647780}.sample-prompt p{line-height:1.5;font-size:14px;margin:6px 0 15px}.response-row{padding:12px 14px;border-radius:9px;margin-bottom:10px;border:1px solid #d9e4e6;background:#fff}.response-status{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px}.response-status span{font-weight:700;color:#9b4930}.response-row.accepted{border-color:#a8d9c5;background:#f4fbf7}.accepted .response-status span{color:#08794f}.response-row p{font-size:15px;line-height:1.5;margin:7px 0 3px;font-weight:550}.response-row small{font-size:12px;line-height:1.5;display:block;color:#5d6972}.preview-bottom{display:flex;align-items:flex-start;gap:9px;margin-top:15px}.check-circle{color:var(--teal);font-weight:800;background:#dff2eb;border-radius:50%;height:24px;min-width:24px;text-align:center;line-height:24px}.preview-bottom strong{font-size:13px}.preview-bottom p{font-size:12px;color:var(--muted);line-height:1.5;margin:2px 0 0}.focus-strip{border-bottom:1px solid var(--line);background:#fafcfc}.strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding-top:27px;padding-bottom:27px}.strip-grid>div+div{border-left:1px solid var(--line);padding-left:36px}.strip-value,.strip-label{display:block}.strip-value{font-size:23px;font-weight:750;letter-spacing:-.04em;line-height:1.3}.strip-label{font-size:14px;color:var(--muted);margin-top:3px}.section{padding-block:73px;scroll-margin-top:25px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:25px;margin-bottom:26px}.section-head>p{max-width:405px;color:var(--muted);font-size:16px;margin:0}.eyebrow{color:var(--teal);text-transform:uppercase;font-weight:780;letter-spacing:.12em;font-size:12px;margin-bottom:9px}h2{font-weight:730;font-size:40px;letter-spacing:-.047em;line-height:1.15;margin:0}h3{font-size:21px;letter-spacing:-.027em;line-height:1.3;font-weight:720;margin-bottom:12px}.note{font-size:14px;line-height:1.65;background:#eff7f5;color:#38584d;border:1px solid #dbece5;border-radius:9px;padding:13px 17px;margin-bottom:25px}.note strong{color:#154c3e}.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px;align-items:start}.work-card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:white;box-shadow:var(--shadow)}.work-visual{padding:18px 17px;background:#edf3f4;min-height:245px;display:flex;flex-direction:column;gap:10px}.mini-top{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:750;line-height:1.5;color:#334c56}.mini-top span:last-child{font-size:11px;font-weight:600;color:#5a6e76;text-align:right}.rubric{background:#fff;border:1px solid #dee8e9;border-radius:9px;padding:6px 11px}.rubric>div{display:flex;align-items:center;justify-content:space-between;padding:5px 0;font-size:13px}.rubric>div+div{border-top:1px solid #e7eff0}.score{font-size:11px;font-weight:800;background:#e4f5ec;color:#0d7754;border-radius:5px;width:24px;text-align:center}.mini-result{font-size:12px;font-weight:750;color:var(--teal);background:#dff1e8;border-radius:6px;padding:7px 10px}.language-visual{background:#f1f5f0}.language-box{background:#fff;border:1px solid #e0e6e0;border-radius:8px;padding:9px 11px}.language-box p{margin:3px 0;font-size:13px;line-height:1.5}.language-box mark{background:#fbe6e2;color:#96452f}.language-box ins{color:#0c7955;text-decoration:none;background:#dcf2e4}.language-box.improved{border-color:#bedbca}.visual-foot{color:#506770;font-size:12px;margin-top:auto;line-height:1.4}.data-visual{background:#edf2f7}.mini-table{border-collapse:separate;border-spacing:0;width:100%;background:#fff;border:1px solid #dce5ed;border-radius:8px;overflow:hidden;font-size:12px}.mini-table th{text-align:left;background:#f8fafd;color:#526473;font-weight:700;font-size:11px}.mini-table th,.mini-table td{padding:7px 6px;border-bottom:1px solid #e5ebee;white-space:nowrap}.mini-table tr:last-child td{border-bottom:0}.table-flag,.table-ok{border-radius:4px;font-size:10px;background:#fff0df;color:#925c19;padding:3px 5px;font-weight:700}.table-ok{background:#dff4eb;color:#0f7552}.work-info{padding:21px 19px 18px}.category{display:block;font-size:11px;font-weight:800;color:var(--teal);letter-spacing:.075em;margin-bottom:8px}.work-info h3{margin-bottom:9px}.work-info>p{font-size:15px;color:var(--muted);line-height:1.6;min-height:76px;margin-bottom:15px}details{border-top:1px solid var(--line);padding-top:13px}summary{cursor:pointer;color:var(--teal);font-size:14px;font-weight:740;list-style-position:inside}summary:hover{text-decoration:underline}.detail-content{padding-top:13px;font-size:14px;color:#415561;line-height:1.6}.detail-content p{margin-bottom:10px}.download{display:inline-block;color:var(--teal);font-weight:750;text-decoration:underline}.experience-section{background:var(--pale);border-block:1px solid var(--line)}.experience-list{border-top:1px solid #cfdcde}.job{display:grid;grid-template-columns:245px 1fr;gap:32px;padding:27px 0;border-bottom:1px solid #cfdcde}.company{font-size:18px;font-weight:750;margin-bottom:4px}.date{font-size:14px;color:var(--muted)}.job-content h3{margin-bottom:9px;font-size:20px}.job-content ul{padding-left:20px;color:#4b5f6a;margin:0;line-height:1.65;font-size:16px}.job-content li+li{margin-top:4px}.education-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px}.degree{border:1px solid var(--line);border-radius:var(--radius);padding:29px;background:linear-gradient(145deg,#f7faf9,#fff);box-shadow:var(--shadow)}.degree-top{display:flex;justify-content:space-between;align-items:flex-start}.gpa{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #cddfda;background:#eaf7f1;width:77px;height:77px;border-radius:12px;color:#156e57;line-height:1.1}.gpa strong{font-size:30px;letter-spacing:-.05em}.gpa span{font-size:12px;margin-top:5px}.degree h3{font-size:26px;margin:0 0 21px;letter-spacing:-.04em}.degree .muted{font-size:13px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}.degree h4{font-size:19px;margin-bottom:8px}.degree p:not(.muted){color:var(--muted);font-size:16px;line-height:1.55}.recognition{display:flex;flex-direction:column;gap:12px}.recognition article{flex:1;border:1px solid var(--line);padding:22px 24px;border-radius:12px}.recognition h3{font-size:19px;margin-bottom:7px}.recognition p{font-size:15px;color:var(--muted);margin-bottom:0}.recognition .fineprint{font-size:12px;padding:0 2px}.skills-section{background:#f6f8fa;border-top:1px solid var(--line)}.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.skills-grid article{padding:22px 0;border-top:1px solid #cad9dd}.skills-grid h3{font-size:19px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tags span{padding:5px 10px;font-size:13px;font-weight:600;line-height:1.5;background:#fff;border:1px solid #d9e3e5;border-radius:6px;color:#405968}.contact-section{background:var(--navy);color:white;padding:57px 0}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.contact-section .eyebrow{color:var(--mint)}.contact-section h2{font-size:39px;margin-bottom:13px}.contact-section p:not(.eyebrow){color:#c5d3db;font-size:16px;margin-bottom:0;max-width:470px}.contact-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;align-items:center}.email{width:100%;text-align:right;color:#c6d6dc;font-size:14px;overflow-wrap:anywhere}#copy-status{width:100%;text-align:right;color:var(--mint);font-size:13px;min-height:0}#copy-status:empty{display:none}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;padding-block:22px;color:#647681;font-size:13px}footer a{color:var(--teal);font-weight:700}
-@media(max-width:940px){.wrap{padding-inline:26px}.hero-grid{gap:27px;grid-template-columns:1fr 1fr}.hero{padding:60px 0}.hero-name{margin-top:21px}h1{font-size:54px}.lead{font-size:17px}.preview-body,.preview-top{padding:15px 16px}.work-grid{gap:13px}.work-visual{padding:13px 10px}.work-info{padding:17px 14px}.mini-table th,.mini-table td{padding:6px 4px}.work-info>p{min-height:99px}.section{padding-block:55px}}@media(max-width:700px){.wrap{padding-inline:20px}.nav{height:auto;min-height:65px;padding-block:14px;align-items:flex-start;gap:12px;flex-direction:column}.brand{font-size:15px}nav{width:100%;gap:18px;flex-wrap:wrap;justify-content:flex-start;font-size:13px}.nav-contact{padding:0;border:0;color:var(--teal)}.hero{padding:45px 0}.hero-grid{grid-template-columns:1fr;gap:34px}.hero-name{font-size:18px;margin-top:20px}h1{font-size:clamp(44px,11vw,65px)}.hero-foot{margin-top:22px}.hero-preview{max-width:500px;width:100%}.strip-grid{gap:13px;padding-block:20px}.strip-grid>div+div{padding-left:12px}.strip-value{font-size:18px;overflow-wrap:anywhere}.strip-label{font-size:12px}.section{padding-block:46px}.section-head{display:block;margin-bottom:21px}.section-head>p{margin-top:12px}h2{font-size:33px}.work-grid{grid-template-columns:1fr;gap:18px}.work-card{max-width:540px}.work-visual{padding:17px 19px;min-height:225px}.work-info{padding:20px}.work-info>p{min-height:0}.job{grid-template-columns:1fr;gap:10px;padding:22px 0}.education-grid,.skills-grid,.contact-grid{grid-template-columns:1fr;gap:17px}.degree{padding:23px}.contact-section{padding:43px 0}.contact-actions{justify-content:flex-start}.email,#copy-status{text-align:left}.skills-grid article{padding:15px 0}.footer-inner{font-size:12px}.location{font-size:12px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-@media(min-width:941px){.work-visual{min-height:262px}}
-@media(min-width:701px) and (max-width:940px){.work-grid{grid-template-columns:repeat(2,1fr);gap:18px}.work-visual{min-height:247px;padding:18px 16px}.work-info>p{min-height:76px}}
+    * {
+      box-sizing: border-box;
+    }
 
-</style>
-  
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: #292929;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 28px 36px;
+    }
+
+    a {
+      color: #245b91;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #173d64;
+    }
+
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 600;
+      letter-spacing: -1.3px;
+      line-height: 1.2;
+      margin: 0 0 10px;
+    }
+
+    .subtitle {
+      font-size: 19px;
+      color: #555;
+      margin: 0 0 5px;
+    }
+
+    .contact-line {
+      color: #555;
+      margin: 0;
+      font-size: 15px;
+      overflow-wrap: anywhere;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin-top: 24px;
+    }
+
+    nav a {
+      font-size: 15px;
+    }
+
+    section {
+      margin-top: 34px;
+      scroll-margin-top: 20px;
+    }
+
+    h2 {
+      font-size: 23px;
+      font-weight: 600;
+      color: #222;
+      margin: 0 0 12px;
+      line-height: 1.35;
+    }
+
+    h3 {
+      font-size: 17px;
+      margin: 20px 0 5px;
+      line-height: 1.5;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      padding-left: 23px;
+      margin: 8px 0 16px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .role {
+      margin-bottom: 20px;
+    }
+
+    .role h3 {
+      margin-bottom: 0;
+    }
+
+    .date {
+      font-size: 14px;
+      color: #666;
+      margin: 1px 0 7px;
+    }
+
+    .sample {
+      margin: 18px 0 24px;
+    }
+
+    .sample h3 {
+      margin-top: 0;
+    }
+
+    .example {
+      background: #f7f7f7;
+      border-left: 3px solid #c4c4c4;
+      padding: 12px 16px;
+      margin: 10px 0 12px;
+    }
+
+    .example p:last-child {
+      margin-bottom: 0;
+    }
+
+    .muted {
+      font-size: 14px;
+      color: #666;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th, td {
+      border-bottom: 1px solid #ddd;
+      padding: 9px 8px;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f7f7f7;
+      font-weight: 600;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+    }
+
+    footer {
+      margin-top: 45px;
+      padding-top: 15px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+      color: #666;
+    }
+
+    :focus-visible {
+      outline: 2px solid #245b91;
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 32px 20px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+
+      .subtitle {
+        font-size: 17px;
+      }
+
+      nav {
+        gap: 7px 15px;
+      }
+
+      th, td {
+        padding: 7px 5px;
+      }
+    }
+  </style>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="#" aria-label="Nguyen Trung Nguyen home"><span class="brandmark">N<span>.</span></span><span>Nguyen Trung Nguyen</span></a>
-      <nav aria-label="Main navigation"><a href="#work">Work samples</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact" class="nav-contact">Contact</a></nav>
-    </div>
-  </header>
-  <main id="main">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <div class="location"><span class="location-line"></span>Vietnam · Native Vietnamese · Proficient English</div>
-          <p class="hero-name">Nguyen Trung Nguyen</p>
-          <h1>AI training <span>&amp;</span><br>language quality.</h1>
-          <p class="lead">Evaluating AI responses, improving Vietnamese language data, and applying structured quality checks with a background in Artificial Intelligence.</p>
-          <div class="hero-buttons"><a class="button primary" href="#work">Explore work samples</a><a class="button secondary" href="#experience">View experience</a></div>
-          <div class="hero-foot">AI response evaluation <span></span> Data annotation <span></span> Linguistic QA</div>
-        </div>
-        <div class="hero-preview" aria-label="Illustrative AI evaluation sample">
-          <div class="preview-top"><span class="preview-icon">QA</span><div><strong>Response evaluation</strong><small>Illustrative review sample</small></div><span class="preview-tag">EN / VI</span></div>
-          <div class="preview-body">
-            <div class="sample-prompt"><span class="micro">USER INSTRUCTION</span><p>Translate “The meeting has been moved to Friday” into Vietnamese.</p></div>
-            <div class="response-row rejected"><div class="response-status"><strong>Response A</strong><span>Needs correction</span></div><p>Cuộc họp đã bị hủy vào thứ Sáu.</p><small>Meaning error: “moved” is rendered as “cancelled.”</small></div>
-            <div class="response-row accepted"><div class="response-status"><strong>Response B</strong><span>Preferred</span></div><p>Cuộc họp đã được dời sang thứ Sáu.</p><small>Preserves the timing and original meaning.</small></div>
-            <div class="preview-bottom"><span class="check-circle">✓</span><div><strong>Evaluation rationale</strong><p>Response B is accurate, fluent, and follows the instruction without introducing unrelated information.</p></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="focus-strip" aria-label="Primary qualifications"><div class="wrap strip-grid">
-      <div><span class="strip-value">2024–Present</span><span class="strip-label">AI Trainer · Outlier</span></div>
-      <div><span class="strip-value">8.8</span><span class="strip-label">GPA · FPT University</span></div>
-      <div><span class="strip-value">Vietnamese</span><span class="strip-label">Native language expertise</span></div>
-    </div></section>
-    <section class="wrap section" id="work">
-      <div class="section-head"><div><p class="eyebrow">Portfolio</p><h2>Work samples</h2></div><p>Three practical examples of reviewing model responses, language, and structured data.</p></div>
-      <div class="note" role="note"><strong>About these samples.</strong> The exercises and synthetic data below were prepared for this portfolio as illustrations. They are not confidential client deliverables, independently verified work history, or measured project outcomes.</div>
-      <div class="work-grid">
-        <article class="work-card">
-          <div class="work-visual evaluation-visual">
-            <div class="mini-top"><span>Evaluation rubric</span><span>Illustrative</span></div>
-            <div class="rubric"><div><span>Accuracy</span><span class="score pass">B</span></div><div><span>Instruction adherence</span><span class="score pass">B</span></div><div><span>Natural Vietnamese</span><span class="score pass">B</span></div><div><span>Meaning preservation</span><span class="score pass">B</span></div></div>
-            <div class="mini-result">Preferred response: B</div>
-          </div>
-          <div class="work-info"><span class="category">AI TRAINING</span><h3>AI response comparison</h3><p>Evaluate translation accuracy, language fluency, semantic fidelity and instruction following.</p><details><summary>Read the assessment</summary><div class="detail-content"><p><strong>Task:</strong> Select the stronger translation shown above.</p><p><strong>Finding:</strong> Response A changes the event from rescheduled to cancelled, which alters its meaning.</p><p><strong>Decision:</strong> Response B faithfully communicates the new meeting day.</p><p><strong>Principle:</strong> Fluency alone is insufficient when factual meaning is lost.</p></div></details></div>
-        </article>
-        <article class="work-card">
-          <div class="work-visual language-visual"><div class="mini-top"><span>Vietnamese localization</span><span>Illustrative</span></div><div class="language-box"><span class="micro">BEFORE</span><p>Vui lòng nhấn vào nút để <mark>tiến hành sự xác nhận</mark>.</p></div><div class="language-box improved"><span class="micro">AFTER</span><p>Vui lòng nhấn nút <ins>để xác nhận</ins>.</p></div><small class="visual-foot">Clearer wording · Same intended meaning</small></div>
-          <div class="work-info"><span class="category">LINGUISTIC QUALITY</span><h3>Vietnamese content review</h3><p>Improve phrasing, remove literal translation artifacts, and preserve the meaning and tone.</p><details><summary>Read the assessment</summary><div class="detail-content"><p><strong>Task:</strong> Review a localized interface instruction.</p><p><strong>Finding:</strong> “Tiến hành sự xác nhận” is unnecessarily formal and unnatural in this context.</p><p><strong>Correction:</strong> “Để xác nhận” is concise, idiomatic and retains the action.</p><p><strong>Checks:</strong> Meaning, register, diacritics, punctuation and clarity.</p></div></details></div>
-        </article>
-        <article class="work-card">
-          <div class="work-visual data-visual"><div class="mini-top"><span>Label validation</span><span>Synthetic dataset</span></div><table class="mini-table"><thead><tr><th>ID</th><th>Issue</th><th>Review</th></tr></thead><tbody><tr><td>001</td><td>Label mismatch</td><td><span class="table-flag">Correct</span></td></tr><tr><td>002</td><td>Missing label</td><td><span class="table-flag">Complete</span></td></tr><tr><td>003</td><td>No issue</td><td><span class="table-ok">Keep</span></td></tr><tr><td>004</td><td>Duplicate</td><td><span class="table-flag">Review</span></td></tr></tbody></table><small class="visual-foot">Validate · Classify · Document</small></div>
-          <div class="work-info"><span class="category">DATA ANNOTATION</span><h3>Dataset quality audit</h3><p>Identify incorrect labels, missing values and duplicate records in a small synthetic dataset.</p><details><summary>Read the assessment</summary><div class="detail-content"><p><strong>Task:</strong> Review intent labels in four synthetic support messages.</p><p><strong>Finding:</strong> A label mismatch, an empty label and a potential duplicate require attention.</p><p><strong>Method:</strong> Compare each message to the label definitions, flag exceptions and document corrections.</p><p><a class="download" href="data:text/csv;base64,aWQsc3ludGhldGljX21lc3NhZ2Usb3JpZ2luYWxfbGFiZWwscmV2aWV3X3N0YXR1cyxyZWNvbW1lbmRlZF9sYWJlbCxyZXZpZXdfbm90ZQowMDEsIkkgZm9yZ290IG15IHBhc3N3b3JkIGFuZCBjYW5ub3QgbG9nIGluIixiaWxsaW5nLGNvcnJlY3QsYWNjb3VudF9hY2Nlc3MsIlRoZSB1c2VyJ3MgaXNzdWUgY29uY2VybnMgYWNjb3VudCBhY2Nlc3MuIgowMDIsIkkgd291bGQgbGlrZSB0byB1cGRhdGUgbXkgY29udGFjdCBpbmZvcm1hdGlvbiIsLGNvbXBsZXRlLHByb2ZpbGVfdXBkYXRlLCJNaXNzaW5nIGludGVudCBsYWJlbC4iCjAwMywiQ2FuIEkgZ2V0IGEgY29weSBvZiBteSBsYXRlc3QgaW52b2ljZT8iLGJpbGxpbmcsa2VlcCxiaWxsaW5nLCJUaGUgZXhpc3RpbmcgbGFiZWwgbWF0Y2hlcyB0aGUgaW50ZW50LiIKMDA0LCJJIGZvcmdvdCBteSBwYXNzd29yZCBhbmQgY2Fubm90IGxvZyBpbiIsYWNjb3VudF9hY2Nlc3MscmV2aWV3LGFjY291bnRfYWNjZXNzLCJQb3RlbnRpYWwgZHVwbGljYXRlIG9mIGVudHJ5IDAwMTsgY29uZmlybSByZWNvcmQgaWRlbnRpdHkgYmVmb3JlIHJlbW92YWwuIgo=" download="annotation-review.csv">Download the sample CSV</a></p></div></details></div>
-        </article>
-      </div>
-    </section>
-    <section class="experience-section" id="experience">
-      <div class="wrap section"><div class="section-head"><div><p class="eyebrow">Professional background</p><h2>Experience</h2></div><p>AI response assessment, Vietnamese language projects, and audio-related machine learning.</p></div>
-      <div class="experience-list">
-        <article class="job"><div class="job-meta"><div class="company">Outlier</div><div class="date">Jun 2024 – Present</div></div><div class="job-content"><h3>AI Trainer</h3><ul><li>Created prompts and evaluated AI responses for accuracy, instruction following, localization and writing quality.</li><li>Identified reasoning and language errors, corrected responses and contributed training examples.</li></ul></div></article>
-        <article class="job"><div class="job-meta"><div class="company">OneForma</div></div><div class="job-content"><h3>AI Trainer</h3><ul><li>Participated in Vietnamese voice recording and language data collection projects following project-specific instructions.</li><li>Reviewed Vietnamese content for clarity, accuracy, natural phrasing and consistency with annotation guidelines.</li></ul></div></article>
-        <article class="job"><div class="job-meta"><div class="company">Appen</div></div><div class="job-content"><h3>AI Trainer</h3><ul><li>Evaluated AI-generated language content and identified grammatical, contextual and factual issues.</li><li>Edited written outputs while preserving intended meaning and maintaining consistent quality standards.</li></ul></div></article>
-        <article class="job"><div class="job-meta"><div class="company">AI Engineering</div><div class="date">Jul 2022 – Jan 2023</div></div><div class="job-content"><h3>AI Engineer Intern</h3><ul><li>Contributed to an AI project focused on sound detection, gaining experience with audio-related machine learning tasks.</li></ul></div></article>
-      </div>
-      </div>
-    </section>
-    <section class="wrap section" id="education">
-      <div class="section-head"><div><p class="eyebrow">Academic background</p><h2>Education &amp; recognition</h2></div></div>
-      <div class="education-grid">
-        <article class="degree"><div class="degree-top"><span class="category">FPT UNIVERSITY</span><div class="gpa"><strong>8.8</strong><span>GPA</span></div></div><h3>Bachelor's Degree in<br>Artificial Intelligence</h3><p class="muted">Capstone project</p><h4>Motion Capture Optimization</h4><p>Academic project focused on motion capture optimization using Transformer architecture and Python.</p><div class="tags"><span>Python</span><span>Transformer</span><span>Machine Learning</span></div></article>
-        <div class="recognition">
-          <article><h3>Mathematical Olympiad</h3><p>First prize in a Mathematical Olympiad organized by the Russian Embassy, and a full scholarship from Russian universities.</p></article>
-          <article><h3>FPT University scholarship</h3><p>Full scholarship awarded based on a mathematical logic assessment.</p></article>
-          <p class="fineprint">Academic and award information is drawn from the supplied résumé.</p>
-        </div>
-      </div>
-    </section>
-    <section class="skills-section">
-      <div class="wrap section"><div class="section-head"><div><p class="eyebrow">Capabilities</p><h2>Skills &amp; tools</h2></div></div><div class="skills-grid">
-        <article><h3>AI &amp; data quality</h3><div class="tags"><span>AI response evaluation</span><span>Prompt creation</span><span>Data annotation</span><span>Quality assurance</span><span>Guideline adherence</span></div></article>
-        <article><h3>Language &amp; audio</h3><div class="tags"><span>Vietnamese · Native</span><span>English · Proficient</span><span>Proofreading</span><span>Language correction</span><span>Audio data collection</span></div></article>
-        <article><h3>Technology</h3><div class="tags"><span>Python</span><span>SQL</span><span>Tableau</span><span>Power BI</span></div></article>
-      </div></div>
-    </section>
-    <section id="contact" class="contact-section"><div class="wrap contact-grid"><div><p class="eyebrow">Contact</p><h2>Let's connect.</h2><p>For professional inquiries about AI training, data annotation, and Vietnamese language quality.</p></div><div class="contact-actions"><a class="button primary" href="mailto:nguyentrungnguyen0610@gmail.com">Send an email</a><button class="button secondary" id="copy-email" type="button">Copy email</button><span id="copy-status" role="status"></span><span class="email">nguyentrungnguyen0610@gmail.com</span></div></div></section>
-  </main>
-  <footer><div class="wrap footer-inner"><span>© 2026 Nguyen Trung Nguyen</span><span>Professional portfolio · Vietnam</span><a href="#">Back to top</a></div></footer>
-<script>
-const emailButton=document.getElementById('copy-email');
-const status=document.getElementById('copy-status');
-emailButton.addEventListener('click',async()=>{
-  try{
-    await navigator.clipboard.writeText('nguyentrungnguyen0610@gmail.com');
-    status.textContent='Email address copied.';
-  }catch{
-    status.textContent='Please select and copy the email address below.';
-  }
-});
 
-</script>
+<body>
+  <main class="container">
+
+    <header>
+      <h1>Nguyen Trung Nguyen</h1>
+      <p class="subtitle">Vietnamese AI Trainer</p>
+
+      <p class="contact-line">
+        Vietnam &middot;
+        <a href="mailto:nguyentrungnguyen0610@gmail.com">Email</a>
+        &middot;
+        <a href="https://github.com/tkkgn">GitHub</a>
+      </p>
+
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Daily work</a>
+        <a href="#experience">Experience</a>
+        <a href="#samples">Work samples</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+      </nav>
+    </header>
+
+    <section id="about">
+      <h2>About me</h2>
+
+      <p>
+        Hi, I'm Nguyen. I'm a native Vietnamese speaker with a
+        background in artificial intelligence. Most of my work
+        involves reviewing AI-generated answers, checking Vietnamese
+        language quality, and preparing training data.
+      </p>
+
+      <p>
+        I enjoy working on tasks that require both attention to
+        detail and an understanding of how Vietnamese is actually
+        used. My academic background also introduced me to machine
+        learning, Python, and data analysis. I keep some of my
+        technical projects and notebooks on
+        <a href="https://github.com/tkkgn">GitHub</a>.
+      </p>
+    </section>
+
+    <section id="work">
+      <h2>What I do as an AI trainer</h2>
+
+      <p>
+        My daily tasks depend on the project, but the general
+        process is similar across most language evaluation
+        and annotation assignments.
+      </p>
+
+      <ul>
+        <li>
+          <strong>Review project guidelines.</strong>
+          Before starting a task, I read the instructions,
+          scoring criteria, examples, and expected output format.
+          I use those criteria when making decisions.
+        </li>
+
+        <li>
+          <strong>Write and review prompts.</strong>
+          I work with Vietnamese prompts for everyday questions,
+          translations, explanations, summarization, and rewriting.
+          I check whether the requests are clear, natural, and
+          specific enough for the model to answer.
+        </li>
+
+        <li>
+          <strong>Evaluate AI responses.</strong>
+          I check how well an answer addresses the question,
+          follows instructions, and presents accurate information.
+          When comparing responses, I look at their strengths and
+          weaknesses before selecting the better one.
+        </li>
+
+        <li>
+          <strong>Check Vietnamese language quality.</strong>
+          I review grammar, spelling, diacritics, punctuation,
+          word choice, and sentence structure. I also consider
+          context, tone, forms of address, and whether a phrase
+          sounds natural to a Vietnamese speaker.
+        </li>
+
+        <li>
+          <strong>Identify and correct errors.</strong>
+          I flag factual, logical, linguistic, and
+          instruction-following problems. Depending on the
+          guidelines, I assign the appropriate label or rating,
+          explain my decision, and revise incorrect or awkward text.
+        </li>
+
+        <li>
+          <strong>Check my work before submitting.</strong>
+          I reread the response and my assessment, check whether
+          the rating matches the explanation, and make sure
+          the final answer meets the required format.
+        </li>
+      </ul>
+
+      <p>
+        I have also participated in Vietnamese voice recording
+        and language data collection projects. For these tasks,
+        I follow the recording instructions, read the assigned
+        prompts, and check that my submissions meet the project
+        requirements.
+      </p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="role">
+        <h3>AI Trainer &middot; Outlier</h3>
+        <p class="date">June 2024 &ndash; Present</p>
+
+        <p>
+          I create prompts, review AI-generated responses,
+          and check them for accuracy, reasoning, instruction
+          following, and Vietnamese localization. I provide
+          explanations for my evaluations and correct issues
+          when required.
+        </p>
+      </div>
+
+      <div class="role">
+        <h3>AI Trainer &middot; OneForma</h3>
+
+        <p>
+          I have worked on Vietnamese voice recording and
+          language data collection tasks. My work includes
+          following project guidelines and reviewing Vietnamese
+          content for clarity, accuracy, and natural phrasing.
+        </p>
+      </div>
+
+      <div class="role">
+        <h3>AI Trainer &middot; Appen</h3>
+
+        <p>
+          I evaluate AI-generated language content, identify
+          grammatical, contextual, and factual issues, and edit
+          written responses while preserving their original meaning.
+        </p>
+      </div>
+
+      <div class="role">
+        <h3>AI Engineer Intern</h3>
+        <p class="date">July 2022 &ndash; January 2023</p>
+
+        <p>
+          I contributed to an AI project focused on sound detection
+          and gained practical exposure to audio-related machine
+          learning tasks.
+        </p>
+      </div>
+    </section>
+
+    <section id="samples">
+      <h2>Work samples</h2>
+
+      <p class="muted">
+        The following are illustrative exercises prepared for
+        this portfolio. They do not contain client data or
+        confidential project material.
+      </p>
+
+      <article class="sample">
+        <h3>1. Evaluating an AI translation</h3>
+
+        <p>
+          One thing I look for during translation evaluation is
+          whether the response preserves the meaning of the
+          source sentence.
+        </p>
+
+        <div class="example">
+          <p>
+            <strong>Source:</strong>
+            She has been waiting for two hours.
+          </p>
+
+          <p>
+            <strong>Response A:</strong>
+            <span lang="vi">Cô ấy sẽ chờ trong hai tiếng.</span>
+          </p>
+
+          <p>
+            <strong>Response B:</strong>
+            <span lang="vi">Cô ấy đã chờ được hai tiếng rồi.</span>
+          </p>
+        </div>
+
+        <p>
+          I would choose Response B. The first response uses
+          the future tense, which changes the meaning of the
+          original sentence. The second response accurately
+          expresses the duration of the action and sounds natural
+          in Vietnamese.
+        </p>
+      </article>
+
+      <article class="sample">
+        <h3>2. Reviewing Vietnamese localization</h3>
+
+        <p>
+          Sometimes the translation is understandable but reads
+          awkwardly. In these cases, I focus on clarity while
+          keeping the original instruction intact.
+        </p>
+
+        <div class="example">
+          <p>
+            <strong>Before:</strong>
+            <span lang="vi">
+              Vui lòng nhấn vào nút để tiến hành sự xác nhận.
+            </span>
+          </p>
+
+          <p>
+            <strong>After:</strong>
+            <span lang="vi">
+              Vui lòng nhấn nút để xác nhận.
+            </span>
+          </p>
+        </div>
+
+        <p>
+          The revised version is shorter and more idiomatic.
+          It communicates the same instruction without
+          unnecessary wording.
+        </p>
+      </article>
+
+      <article class="sample">
+        <h3>3. Checking data annotation quality</h3>
+
+        <p>
+          In this small synthetic dataset, I compare customer
+          messages with their assigned intent labels and record
+          the corrections or further checks needed.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Record</th>
+                <th>Original label</th>
+                <th>Review</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Password reset request</td>
+                <td>Billing</td>
+                <td>Change to account access</td>
+              </tr>
+
+              <tr>
+                <td>Update contact information</td>
+                <td>Missing</td>
+                <td>Assign profile update</td>
+              </tr>
+
+              <tr>
+                <td>Request invoice copy</td>
+                <td>Billing</td>
+                <td>Keep existing label</td>
+              </tr>
+
+              <tr>
+                <td>Repeated password reset request</td>
+                <td>Account access</td>
+                <td>Review potential duplicate</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          Even when all entries have labels, I still check
+          whether each label matches its message. A complete
+          dataset can contain incorrect classifications or
+          duplicate records.
+        </p>
+
+        <p>
+          <a href="#" id="download-csv">
+            Download the sample data (CSV)
+          </a>
+        </p>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+
+      <h3>FPT University</h3>
+
+      <p>
+        Bachelor's Degree in Artificial Intelligence
+        &middot; GPA: 8.8
+      </p>
+
+      <p>
+        <strong>Capstone project:</strong>
+        Motion Capture Optimization using Transformer
+        architecture and Python.
+      </p>
+
+      <h3>Awards and scholarships</h3>
+
+      <ul>
+        <li>
+          First prize in a Mathematical Olympiad organized
+          by the Russian Embassy and a full scholarship
+          from Russian universities.
+        </li>
+
+        <li>
+          Full scholarship from FPT University based
+          on a mathematical logic assessment.
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <ul>
+        <li>
+          <strong>AI and data:</strong>
+          AI response evaluation, prompt writing,
+          data annotation, quality assurance,
+          and guideline interpretation.
+        </li>
+
+        <li>
+          <strong>Language:</strong>
+          Vietnamese (native), English (proficient),
+          proofreading, localization, and text correction.
+        </li>
+
+        <li>
+          <strong>Technical:</strong>
+          Python, SQL, Tableau, and Power BI.
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <p>
+        You can reach me at
+        <a href="mailto:nguyentrungnguyen0610@gmail.com">
+          nguyentrungnguyen0610@gmail.com
+        </a>.
+        My coding projects are available on
+        <a href="https://github.com/tkkgn">GitHub</a>.
+      </p>
+    </section>
+
+    <footer>
+      Nguyen Trung Nguyen &middot; Personal portfolio
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById('download-csv')
+      .addEventListener('click', function(event) {
+
+        event.preventDefault();
+
+        const csv = [
+          'id,message,original_label,review,recommended_label',
+          '001,I forgot my password and cannot log in,billing,correct,account_access',
+          '002,I would like to update my contact information,,complete,profile_update',
+          '003,Can I get a copy of my latest invoice?,billing,keep,billing',
+          '004,I forgot my password and cannot log in,account_access,review potential duplicate,account_access'
+        ].join('\n');
+
+        const url = URL.createObjectURL(
+          new Blob([csv], {
+            type: 'text/csv;charset=utf-8'
+          })
+        );
+
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'annotation-review.csv';
+
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+
+        setTimeout(function() {
+          URL.revokeObjectURL(url);
+        }, 1000);
+      });
+  </script>
+
 </body>
 </html>
